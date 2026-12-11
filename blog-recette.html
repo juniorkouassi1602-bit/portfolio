@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Cuisine- Recette de Pâtes Crémeuses</title>
+    <!-- <link rel="stylesheet" href="recette.css"> -->
+    <!-- code d'integration -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+        <style>
+            body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  background: #f8f9fa;
+  color: #333;
+}
+
+/* Limiter la largeur du contenu sur grands écrans */
+.page-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+/* Titres principaux */
+h1,
+h2,
+h3 {
+  color: #2b4eff;
+  margin-top: 0;
+}
+.site-header {
+  background: #2b4eff;
+  color: #fff;
+  padding: 1.5rem 0;
+}
+
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+.site-header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.3rem;
+  color: white;
+}
+.tagline {
+  font-size: 0.95rem;
+}
+/* menu interne */
+.menu-interne a {
+  color: #2b4eff;
+  text-decoration: none;
+  background: #fff;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  border: 1px solid #2b4eff;
+  padding: 0.5rem 0.9rem;
+}
+.menu-interne a:hover {
+  background: #2b4eff;
+  color: #fff;
+  border: 1px solid #fff;
+}
+.hero {
+  display: flex;
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+  padding: 1.2rem;
+  background: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 6px rbga(0, 0, 0, 0.06);
+}
+.hero-text {
+  flex: 2;
+}
+.hero-text h2 {
+  margin-bottom: 0.5rem;
+}
+.hero-text p {
+  margin-bottom: 0.8rem;
+}
+.hero-text p {
+  margin-bottom: 0.8rem;
+}
+.hero-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+}
+.hero-info span {
+  padding: 0.35rem 0.7rem;
+  background: #eef3ff;
+  border-radius: 999px;
+}
+.hero-image {
+  flex: 1;
+  display: flex;
+}
+.fake-image {
+  width: 100%;
+  min-height: 160px;
+  background: linear-gradient(135deg, #f39c12, #e74c3c);
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  padding: 0.5rem;
+}
+.layout {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+.recette {
+  flex: 3;
+}
+.sidebar {
+  flex: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.carte {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  font-size: 0.95rem;
+}
+.carte h3 {
+  margin-top: 0;
+  margin-bottom: 0.6rem;
+}
+.liste-ingredients,
+.etapes {
+  padding-left: 1.2rem;
+}
+.etapes li {
+  margin-bottom: 0.6rem;
+}
+
+.astuce {
+  margin-top: 1.2rem;
+  padding: 1rem;
+  background: #eef3ff;
+  border-left: 4px solid #2b4eff;
+  border-radius: 0.5rem;
+}
+/*autres recettes*/
+.autres-recettes {
+  margin-bottom: 2.5rem;
+}
+.cartes-recettes {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.carte-recette {
+  /* chaque élement prend environ 30% 
+et s'adapte  l'espace disponible */
+  flex: 1 1 30%;
+  min-width: 220px;
+  background: #fff;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+.carte-recette h3 {
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+}
+.carte-recette h3 {
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+}
+.badge-temps {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  background: #2b4eff;
+  color: white;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+}
+/*footer*/
+.site-footer {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #777;
+  padding: 1rem 0;
+  border-top: 1px solid #ddd;
+  margin-top: 1rem;
+}
+/*ECRAN tres larges (on peut  légèrement augmenter la taille du texte)*/
+@media (min-width: 1200px) {
+  body {
+    font-size: 1.05rem;
+  }
+}
+/* Tablettes paysage (max 992px)
+- On passe la mise ne page princaple en colonne
+-l'image du hero se reduit
+*/
+@media (max-width: 992px) {
+  .layout {
+    flex-direction: column;
+  }
+  .sidebar {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .sidebar .carte {
+    flex: 1 1 45%;
+  }
+  .hero {
+    flex-direction: column;
+  }
+}
+/* Mobiles (max 576px) :
+   - Marges réduites
+   - Taille de texte légèrement diminuée
+   - Éléments mis en colonne
+   - Cacher la photo
+*/
+@media (max-width: 576px) {
+  .menu-interne {
+    justify-content: center;
+  }
+  .menu-interne a {
+    padding: 0.6rem 1.2rem;
+  }
+  .page-container {
+    padding: 1rem 0.75rem;
+  }
+  body {
+    font-size: 0.95rem;
+  }
+  .hero {
+    padding: 0.9rem;
+  }
+  .hero-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .fake-image {
+    display: none;
+  }
+}
+
+        </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <h1>Le coin Des Gourmands</h1>
+            <p class="tagline">
+                Des recettes simple et savoureuses, pour tous les jours.
+            </p>
+            <!-- menu interne -->
+             <nav class="menu-interne">
+                <a href="#ingredients">Ingrédients</a>
+                <a href="#etapes"> Étapes</a>
+                <a href="#astuces">Astuce </a>
+             </nav>
+        </div>
+    </header>
+    <!-- Conteneur principal -->
+    <div class="page-container">
+        <!-- Bandeau de mise en avant de la recette  -->
+        <section class="hero">
+            <div class="hero-text">
+                <h2> Pâtes crémeuses aux champignons</h2>
+                <p>
+                    Une recette rapide,idéale
+                    pour les soirs de semaine:
+                    des pates,
+                    une sauces onctueuse, des champigons bien dorés... et c'est prêt !
+                </p>
+                <div class="hero-info">
+                    <span> 20 min</span>
+                    <span> Débutant</span>
+                    <span> 2 personnes</span>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Image illustrative générique ( on laisse un bloc de couleur) -->
+                <div class="fake-image">Photo de la recette </div>
+            </div>
+        </section>
+        <!-- Mise en page en 2 colonnes : contenu +sidebar -->
+        <main class="layout">
+            <!-- Colonne principale :  article de recette  -->
+            <article class="recette">
+                <section id="ingredients">
+                    <h3>Ingrédients</h3>
+                    <ul class="liste-ingredients">
+                        <li> 200 g de pâtes (spaguetti...,penne)</li>
+                        <li> 150 g de champignons de Paris</li>
+                        <li> 10 cl de crème fraiche</li>
+                        <li> 1 gousse d'ail</li>
+                        <li> 1 cuillère à soupe d'huile d'olive</li>
+                        <li> Sel, poivre </li>
+                        <li>Parmesan râpé (facultatif)</li>
+                    </ul>
+                </section>
+                <section id="etapes">
+                    <h3> Etapes de préparation</h3>
+                    <ol class="etapes">
+                        <li>
+                            <strong>Cuire les pâtes:</strong> Faites bouillir une grande casserole
+                            d'eau salée et cuisez les pâtes selon les indications du paquet.
+                        </li>
+                        <li>
+                            <strong>Préparer les champignons:</strong> Lavez et émincez les champignons.
+                            Épluchez et hachez l'ail.
+                        </li>
+                        <li>
+                            <strong> Faire revenir:</strong> Dans une poêle, faites chauffer l'huile d'olive,
+                            ajouter l'ail puis les champignons et faites revenir 5 à 7 minutes.
+                        </li>
+                        <li>
+                            <strong>Ajouter la crème :</strong> Verser la crème fraîche,salez,
+                            laissez mijoter quelques minutes à feu doux.
+                        </li>
+                        <li>
+                            <strong> Mélanger :</strong> Égouttez les pâtes , ajoutez-les dans la poêles,
+                            mélangez bien pour enrober de sauce.
+                        </li>
+                        <li>
+                            <strong>Servir :</strong> Server bien chaud ,avec du parmesan si vous les souhaitez.
+                        </li>
+                    </ol>
+                </section>
+                <section id="astuces" class="astuce">
+                    <h3> Astuce du chef </h3>
+                    <p>
+                        Pour encore plus de goût, ajoutez quelques feuilles de basilic frais
+                        au moment de servir.
+                    </p>
+                </section>
+            </article>
+            <!-- colonne  secondaire:sidebar -->
+            <aside class="sidebar">
+                <section class="carte auteur">
+                    <p>
+                        Urielle, passionnée de cuisine rapide et efficace, partage ses recettes préférées
+                        pour les étudiants et les professionnels pressés.
+                    </p>
+
+                </section>
+                <section class="carte categories">
+                    <h3> Catégories</h3>
+                    <ul>
+                        <li> Pâtes & riz</li>
+                        <li> Plats légers</li>
+                        <li> Desserts simple</li>
+                        <li> Pause gourmande </li>
+                    </ul>
+                </section>
+                <section class="carte info-tech">
+                    <h3>Info techniques ( pour les SIO & CIEL)</h3>
+                    <ul>
+                        <li> Layout en flexbox</li>
+                        <li>Unités : %, em, rem, vh, vw</li>
+                        <li> Media queries : 1200/ 992 / 768 / 576</li>
+                        <li>Page 100% responsive</li>
+                    </ul>
+                </section>
+            </aside>
+        </main>
+        <!-- section autre recettes -->
+        <section class="autres-recettes">
+            <h2> Autres recettes à découvrir</h2>
+            <div class="cartes-recettes">
+                <article class="carte-recette">
+                    <h3>Salade de quinoa colorée</h3>
+                    <p>Une salade fraîche avec légumes croquants et vinaigrette maison</p>
+                    <span class="badge-temps"> 15min</span>
+                </article>
+                <article class="carte-recette">
+                    <h3>Omelette aux légumes</h3>
+                    <p>Une omelette riche en protéines pour un repas rapide</p>
+                    <span class="badge-temps"> 10 min</span>
+                </article>
+                <article class="carte-recette">
+                    <h3>Riz aux lait</h3>
+                    <p>Du riz avec du lait en quelques minutes seulement </p>
+                    <span class="badge-temps">25 min</span>
+                </article>
+            </div>
+        </section>
+    </div>
+    <footer class="site-footer">
+        <p>&copy; 2025-Le coin des Gourmands -Blog de cuisine responsive</p>
+
+    </footer>
+
+</body>
+
+</html>

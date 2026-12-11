@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Importation de la police Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="contact.css">
+    <title>Contact | Kouassi Junior</title>
+</head>
+<body>
+
+<header class="main-header">
+    <nav class="container-nav">
+        <img src="esic.jpg" alt="logo esic" class="logo-esic">
+        <div class="nav-links">
+            <a href="porfolio.html" class="btn-back">← Retour au Portfolio</a>
+        </div>
+    </nav>
+</header>
+
+<main class="contact-wrapper">
+    <div class="contact-card">
+        <div class="contact-header">
+            <h1>Me contacter</h1>
+            <p>Un projet, une question ou une opportunité ? Parlons-en.</p>
+        </div>
+        
+        <form action="#" method="POST" class="contact-form">
+            <div class="form-group-row">
+                <div class="form-group">
+                    <label for="fname">Nom</label>
+                    <input type="text" id="fname" name="firstname" placeholder="Votre nom" required>
+                </div>
+                <div class="form-group">
+                    <label for="lname">Prénom</label>
+                    <input type="text" id="lname" name="lastname" placeholder="Votre prénom" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email professionnel</label>
+                <input type="email" id="email" name="email" placeholder="mail@exemple.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Message</label>
+                <textarea id="subject" name="message" placeholder="Comment puis-je vous aider ?" required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Envoyer le message</button>
+        </form>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <p>&copy; 2025 | Kouassi Junior | Portfolio BTS SIO</p>
+</footer>
+
+</body>
+</html>
