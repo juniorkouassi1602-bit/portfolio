@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Import de la police utilisée dans la maquette */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+        .navbar {
+            background-color: #ffffff;
+            overflow: auto;
+            padding: 15px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid #eee;
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Conteneur des liens */
+        .nav-links {
+            gap: 20px;
+            align-items: center ;
+            text-align: center;
+        }
+
+        /* Liens de la Navbar */
+        .navbar a {
+            text-align: center;
+            padding: 8px 16px;
+            color: #666;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.2s ease;
+        }
+
+        /* Survol : passage au noir */
+        .navbar a:hover {
+            color: #000;
+        }
+
+        /* Style du lien actif (Home ou Profil) */
+        .navbar a.active {
+            color: #000;
+            position: relative;
+        }
+
+        /* Le bouton Login transformé en bouton "Pilule" noir de la maquette */
+        .nav-login {
+            background-color: #000 !important;
+            color: #fff !important;
+            border-radius: 50px;
+            padding: 10px 25px !important;
+            margin-left: 10px;
+        }
+
+        .nav-login:hover {
+            background-color: #333 !important;
+            transform: translateY(-1px);
+        }
+
+        /* Responsivité */
+        @media screen and (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                gap: 5px;
+            }
+        }
+    </style>
+
+    <div class="navbar">
+
+        <!-- Liens de navigation -->
+        <div class="nav-links">
+            <a class="active" href="#">Accueil</a>
+            <a href="#">Explorer</a>
+            <a href="#">Aide</a>
+            <a href="#" class="nav-login">Mon Profil</a>
+        </div>
+    </div>
+</head>
+</body>
+
+</html>

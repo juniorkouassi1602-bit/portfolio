@@ -1,0 +1,111 @@
+/* Reset general: Suprime les marges et les paddings par défautsdes élements
+ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Styles généraux du corps de la page  */
+body {
+  /* definit la taille de la police principale du site  */
+  font-family: "Poppins", serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+a {
+  /* supprime le soulignement des liens */
+  text-decoration: none;
+  /* herite de la couleur du texte parent */
+  color: inherit;
+}
+
+/*==================== */
+/*    HEADER           */
+/*===================  */
+
+.header {
+  /* Activer le modèle flexible pour aligner les enfants  */
+  position: sticky;
+  top: 0;
+  display: flex;
+  /* Répartit les éléments à gauche et à droite */
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #2c3e50;
+  color: white;
+  /* Rend le header fixe en haut de la page lors du défiliment */
+  position: sticky;
+  /* rajouter une ombre légère  de profondeur */
+  box-shadow: 0 2px 5px rgb(0, 0, 0, 0.2);
+}
+/* Liste des liens de navigation */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style-type: none;
+ 
+}
+.nav-links a {
+  color: rgb(0, 0, 0);
+  /* animation  */
+  
+}
+/* effet survol sur les liens  */
+.nav-links a:hover {
+  color: #f39c12;
+}
+/*==================== */
+/*    ACCUEIL           */
+/*===================  */
+.home {
+  height: 100vh; /* Hauteur = toute la hauteur de l'écran */
+  display: flex; /* Active Flexbox pour organiser les éléments */
+  flex-direction: column; /* Les éléments s'empilent en colonne */
+  justify-content: center; /* Centre verticalement */
+  align-items: center; /* Centre horizontalement */
+  text-align: center; /* Centre le texte */
+  background: #16a085; /* Couleur d'arrière-plan */
+  color: white; /* Couleur du texte */
+}
+
+/* Titre principal dans la section home */
+.home h1 {
+  font-size: 30px; /* Taille du texte du h1 */
+  margin-bottom: 15px; /* Espace sous le h1 */
+}
+
+/* Classe .h1 pour appliquer une transition au texte */
+
+
+/* Lorsque la souris survole le texte */
+.h1:hover {
+  font-size: 42px; /* Le texte devient plus grand au survol */
+  color: #efc786; /* Couleur du texte au survol */
+  cursor: pointer; /* La souris devient une main (cliquable) */
+  transform: rotate(-5deg); /* Légère rotation pour l'effet visuel */
+}
+
+/* Style du bouton principal */
+.home .btn {
+  background-color: #f39c12; /* Couleur du bouton */
+  padding: 10px 20px; /* Taille interne du bouton */
+  border-radius: 5px; /* Coins arrondis */
+}
+
+/* Style général du bouton */
+.btn {
+  font-size: 16px; /* Taille du texte du bouton */
+  color: white; /* Couleur du texte */
+  border: none; /* Pas de bordure */
+  cursor: pointer; /* Curseur en main */
+
+  
+ 
+}
+
+/* Effet au survol du bouton */
+.home .btn:hover {
+  background-color: #e67e22; /* Changement de couleur au survol */
+}

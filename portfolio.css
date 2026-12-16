@@ -52,7 +52,7 @@ nav { display: flex; justify-content: space-between; align-items: center; }
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('photo4.jpg');
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('photo/photo4.jpg');
     background-size: cover;
     background-position: center;
     height: 400px;
@@ -91,11 +91,17 @@ nav { display: flex; justify-content: space-between; align-items: center; }
     margin-top: 2rem;
 }
 
+
 .skill-item {
+    display: flex;
+    flex-direction: column; /* icône au-dessus, texte en dessous */
+    align-items: center;
+    justify-content: center;
     text-align: center;
-    padding: 1rem;
+    gap: 8px;
     transition: transform 0.3s;
 }
+
 
 .skill-item:hover { transform: translateY(-10px); }
 
@@ -152,4 +158,37 @@ nav { display: flex; justify-content: space-between; align-items: center; }
     .grid-2 { grid-template-columns: 1fr; }
     .nav-links { display: none; } /* On simplifie pour mobile */
     .hero h1 { font-size: 2.5rem; }
+}
+/* Place le bouton en haut à gauche de la 3e colonne (là où était ton lien) */
+.rapport-slot {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding-top: 8px;
+}
+
+/* Reproduction exacte du bouton "Mettre à niveau" */
+.btn-upgrade-style {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #2563eb; /* Bleu roi profond de ta capture */
+    color: #E4E8F5 !important;  /* Blanc légèrement bleuté */
+    padding: 12px 24px;
+    border-radius: 9999px;     /* Pilule parfaitement arrondie */
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none !important;
+    border: none;
+    box-shadow: 0 2px 8px rgba(36, 59, 138, 0.25);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-upgrade-style:hover {
+    background-color: #2E4AB0; /* Légèrement plus clair au survol */
+    transform: translateY(-1px);
+}
+
+.btn-upgrade-style svg {
+    flex-shrink: 0;
 }
